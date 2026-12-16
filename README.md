@@ -44,63 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-- **[Salesforce Field Service & Service Cloud](https://salesforce.com)**  
-
-  Enterprise customer service and field operations cloud uniting AI-powered dispatch scheduling, offline mobile technician apps, asset service contracts, and omnichannel support.
-
-
-
-- **[SAP Service Cloud & Field Service Management](https://sap.com)**  
-
-  Enterprise service and crowd-service FSM platform connecting real-time AI technician scheduling, IoT predictive maintenance, and spare-parts logistics with SAP S/4HANA.
-
-
-
-- **[Microsoft Dynamics 365 Field Service](https://microsoft.com)**  
-
-  Cloud field service and customer support suite featuring Resource Scheduling Optimization (RSO), mixed-reality remote assist, IoT diagnostics, and Copilot work-order summaries.
-
-
-
-- **[ServiceMax (by PTC)](https://servicemax.com)**  
-
-  Asset-centric field service management platform engineered for complex equipment manufacturers, medical devices, and industrial machinery lifecycle service.
-
-
-
-- **[IFS Field Service Management](https://ifs.com)**  
-
-  Enterprise FSM and EAM solution offering real-time dynamic scheduling optimization, reverse logistics, warranty management, and mobile field execution.
-
-
-
-- **[ServiceTitan](https://servicetitan.com)**  
-
-  All-in-one cloud operating system for residential and commercial HVAC, plumbing, electrical, and home-service contractors covering call booking, dispatch, and mobile invoicing.
-
-
-
-- **[Jobber](https://getjobber.com)**  
-
-  Field service scheduling, quoting, dispatching, and client-portal software tailored for home-service businesses and mobile field crews.
-
-
-
-- **[Housecall Pro](https://housecallpro.com)**  
-
-  Cloud field service management app uniting GPS technician tracking, automated customer arrival notifications, digital estimates, and on-site card payments.
-
-
-
-- **[Zendesk](https://zendesk.com)**  
-
-  Omnichannel customer support and engagement platform providing unified agent workspaces, self-service help centers, SLA tracking, and partner FSM dispatch integrations.
-
-
-
-- **[Freshdesk (Freshworks)](https://freshworks.com)**  
-
-  Cloud customer support and field service management suite combining omnichannel ticketing with technician scheduling, service groups, and mobile field apps.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Dynamics 365 Field Service](https://microsoft.com)** | Cloud field service and customer support suite featuring Resource Scheduling Optimization (RSO), mixed-reality remote assist, IoT diagnostics, and Copilot work-order summaries. | $105/user/month (Full); $50/user/month (Contractor); $8/user/month (Team Members) | 30-day free trial (no credit card required; includes work orders, scheduling, mobile app, and sample IoT data) | ~$245B+ annual revenue (Microsoft) |
+| **[Salesforce Field Service & Service Cloud](https://salesforce.com)** | Enterprise customer service and field operations cloud uniting AI-powered dispatch scheduling, offline mobile technician apps, asset service contracts, and omnichannel support. | $175/user/month (Dispatcher/Technician, billed annually; requires Service Cloud base) | 30-day free trial of Salesforce Service Cloud (Field Service module requires guided demo/rep) | ~$38B+ annual revenue (Salesforce) |
+| **[SAP Service Cloud & Field Service Management](https://sap.com)** | Enterprise service and crowd-service FSM platform connecting real-time AI technician scheduling, IoT predictive maintenance, and spare-parts logistics with SAP S/4HANA. | ~$87 (€92)/resource/month (FSM SME edition); ~$60–$80+/user/month est. (Service Cloud) | 30-day basic trial for SAP Service Cloud (shared tenant with sample data); FSM via live demo/sandbox | ~$36B+ annual revenue (SAP) |
+| **[ServiceMax (by PTC)](https://servicemax.com)** | Asset-centric field service management platform engineered for complex equipment manufacturers, medical devices, and industrial machinery lifecycle service. | ~$59/user/month est. baseline (enterprise quote-based) | No free trial or free tier (custom demo via sales only) | ~$2.73B annual revenue (PTC FY26) |
+| **[Zendesk](https://zendesk.com)** | Omnichannel customer support and engagement platform providing unified agent workspaces, self-service help centers, SLA tracking, and partner FSM dispatch integrations. | $19/agent/month (Support Team); $55/agent/month (Suite Team, billed annually) | 14-day free trial (full feature access, no credit card required) | ~$2.0B ARR / $10.2B valuation |
+| **[IFS Field Service Management](https://ifs.com)** | Enterprise FSM and EAM solution offering real-time dynamic scheduling optimization, reverse logistics, warranty management, and mobile field execution. | ~$100–$250+/user/month est. (enterprise quote-based) | No free trial or free tier (personalized demo/POC via sales only) | ~€1.7B (~$1.85B) annual revenue (FY25) |
+| **[ServiceTitan](https://servicetitan.com)** | All-in-one cloud operating system for residential and commercial HVAC, plumbing, electrical, and home-service contractors covering call booking, dispatch, and mobile invoicing. | ~$245–$398/technician/month est. (quote-based, minimum user requirement) | No free trial or free tier (personalized demo and quote only) | ~$961M annual revenue (FY26) / ~$7.0B market cap |
+| **[Freshdesk (Freshworks)](https://freshworks.com)** | Cloud customer support and field service management suite combining omnichannel ticketing with technician scheduling, service groups, and mobile field apps. | $19/agent/month (Growth, billed annually) | 14-day free trial (full Enterprise feature access); limited Free Program up to 2 agents for 6 months | ~$934M TTM revenue (Q3 2026) |
+| **[Jobber](https://getjobber.com)** | Field service scheduling, quoting, dispatching, and client-portal software tailored for home-service businesses and mobile field crews. | $29/month (Core solo, billed annually) or $49/month (monthly) | 14-day free trial (no credit card required, full feature access) | ~$140M–$165M est. revenue / ~$1.25B valuation |
+| **[Housecall Pro](https://housecallpro.com)** | Cloud field service management app uniting GPS technician tracking, automated customer arrival notifications, digital estimates, and on-site card payments. | $59/month (Basic, 1 user, billed annually) or $79/month (monthly) | 14-day free trial (no credit card required) | ~$37M–$200M est. revenue / ~$1.1B valuation |
 
 
 
